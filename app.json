@@ -1,0 +1,11 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "加水印小程序",
+    "navigationBarBackgroundColor": "#1aad19",
+    "navigationBarTextStyle": "white",
+    "backgroundTextStyle": "light"
+  }
+}

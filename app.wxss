@@ -1,0 +1,11 @@
+page {
+  background-color: #f2f2f2;
+}
+.button-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+}
+button {
+  margin-top: 16rpx;
+}

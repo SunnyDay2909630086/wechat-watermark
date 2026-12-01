@@ -1,0 +1,18 @@
+<view class="container">
+  <view class="card">
+    <view class="title">图片加水印</view>
+    <button bindtap="chooseImage">选择图片</button>
+    <input class="input" placeholder="请输入水印文字" value="{{watermarkText}}" bindinput="onTextInput" />
+    <view class="button-wrap">
+      <button bindtap="drawWatermark" type="primary" disabled="{{!imagePath}}">生成水印</button>
+      <button bindtap="saveImage" type="default" disabled="{{!resultImage}}">保存到相册</button>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="title">预览</view>
+    <image wx:if="{{imagePath && !resultImage}}" src="{{imagePath}}" class="preview-image" mode="widthFix" />
+    <canvas wx:if="{{showCanvas}}" canvas-id="watermarkCanvas" class="canvas" style="width:{{canvasWidth}}px; height:{{canvasHeight}}px;" />
+    <image wx:if="{{resultImage}}" src="{{resultImage}}" class="preview-image" mode="widthFix" />
+  </view>
+</view>
